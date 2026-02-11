@@ -1,0 +1,16 @@
+{
+    "name": "distribution-assistant-desktop",
+    "version": "1.0.0",
+    "description": "Desktop Distribution Assistant",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron ."
+    },
+    "dependencies": {
+        "electron": "^33.0.0"
+    },
+    "devDependencies": {
+        "electron-builder": "^26.7.0"
+    }
+}
